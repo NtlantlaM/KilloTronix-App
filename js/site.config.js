@@ -10,10 +10,10 @@ window.SITE = {
     title: "The Detour",
     presaveOpens: "2026-11-13T00:00:00+02:00",   // pre-save button goes live from this moment
     releaseAt:   "2026-11-27T00:00:00+02:00",     // countdown target; button flips to "Listen now"
-    presaveUrl:  "",   // Symphonic pre-save / smart link (needed by 13 Nov)
-    listenUrl:   "",   // smart link or Spotify album link (needed by 27 Nov)
+    presaveUrl:  "https://symphonic.fm/the-detour",   // Symphonic pre-save / smart link (needed by 13 Nov)
+    listenUrl:   "https://symphonic.fm/the-detour",   // smart link or Spotify album link (needed by 27 Nov)
     platforms: {       // fill after release; empty ones are hidden
-      spotify: "", appleMusic: "", youtubeMusic: "", deezer: "", tidal: "", amazonMusic: ""
+      spotify: "https://open.spotify.com/album/6lathUNqviB8qIrydlmzuJ", appleMusic: "https://music.apple.com/album/the-detour/6825452487", youtubeMusic: "https://music.youtube.com/playlist?list=OLAK5uy_nRenYcbeY2huH4rNwoLZ0oqBGmEnnAKns", deezer: "https://www.deezer.com/album/1127319661", tidal: "https://tidal.com/album/571945540", amazonMusic: ""
     }
   },
 
